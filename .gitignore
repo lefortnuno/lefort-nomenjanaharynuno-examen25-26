@@ -1,0 +1,29 @@
+# Ignorer tout
+** 
+
+# Sauf ces fichiers
+!.gitignore  
+!README.md 
+!launch_microservices.bat 
+!docker-compose.yml
+
+!cours-service/
+!cours-service/** 
+!participation-service/
+!participation-service/**
+!config-service/
+!config-service/** 
+!student-service/
+!student-service/**
+
+!ms-gateway/
+!ms-gateway/**
+!ms-discovery/
+!ms-discovery/**
+
+!frontend/
+!frontend/**
+
+**/target/ 
+**/package-lock.json
+**/node_modules/
