@@ -50,7 +50,7 @@ public class ParticipationService {
     public Participation updateParticipation(Long id, Participation participation) {
         Participation existing = participationRepository.findById(id).orElseThrow();
   
-        existing.setIdEtudiant(participation.getStudentId());
+        existing.setStudentId(participation.getStudentId());
         existing.setCourId(participation.getCourId());
 
         participationRepository.save(existing);

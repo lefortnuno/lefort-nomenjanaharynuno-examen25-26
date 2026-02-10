@@ -143,17 +143,9 @@ services:
       - KEYCLOCK_SERVICE_URL=http://192.168.56.1:8080/realms/lefort-realm
       - KEYCLOCK_SERVICE_JWT_URL=http://192.168.56.1:8080/realms/lefort-realm/protocol/openid-connect/certs
     depends_on:
-      ai_service:
+      participation_service:
         condition: service_healthy
-
-  # frontend:
-  #   build: ./frontend
-  #   container_name: react-doc
-  #   ports:
-  #     - "5173:80"
-    # depends_on:
-    #   ms-gateway:
-    #     condition: service_healthy
+ 
 
 volumes:
   jenkins_data:

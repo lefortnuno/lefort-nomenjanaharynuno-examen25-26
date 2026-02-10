@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.PathVariable;
 
 import java.util.List;
 
-@FeignClient("COUR-SERVICE")
+@FeignClient("COURS-SERVICE")
 public interface CourOpenFeign {
     @GetMapping("/cours")
     public List<Cour> getAllCours();
